@@ -4,7 +4,7 @@ An experiment collecting a small amount of personal metrics via GitHub Actions.
 
 This repository demonstrates how to scrape and send a small amount of metrics on demand from GitHub Actions to a remote metrics store using [Grafana Alloy](https://grafana.com/docs/alloy/latest/) and [theduke/prom-write](https://github.com/theduke/prom-write).
 
-## 👀 How it works
+## How it works
 
 The workflow is simple:
 
@@ -15,7 +15,7 @@ The workflow is simple:
 3. Push metrics to Grafana Alloy via `prom-write`.
 4. Alloy pushes metrics (flushing its buffer on teardown) to the remote metrics store using the Prometheus Remote Write API.
 
-## 🔧 For your own experiment
+## For your own experiment
 
 To use this repository for your own experiment, you need:
 
@@ -30,7 +30,7 @@ The following tools will be automatically installed (you must have `nix` install
 
 Run `nix develop` to activate the environment. This will automatically install the above tools. If you prefer [Dev Container](https://containers.dev/), there is configuration available in [./.devcontainer.example/devcontainer.json](./.devcontainer.example/devcontainer.json) with Nix installed.
 
-### 🧪 Set up and testing
+### Set up and testing
 
 1. Copy `.env.example` to `.env` and update it with your own values.
 2. Run `docker compose up --detach` to start the environment.
